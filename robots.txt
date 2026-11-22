@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://virsaisu6.lv/sitemap.xml

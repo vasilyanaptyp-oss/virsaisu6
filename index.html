@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virsaišu iela 6 — Современный таунхаус в Риге</title>
+    <meta name="description" content="Virsaišu iela 6 — эксклюзивный двухэтажный таунхаус на 4 секции в зелёном районе Риги. 3 спальни, терраса 12 м², тёплые полы, южная ориентация.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Virsaišu iela 6 — Современный таунхаус на 4 секции в Риге">
+    <meta property="og:description" content="Четыре просторные квартиры (100–110 м²) с приватными деревянными террасами 12 м² и южным внутренним двором.">
+    <meta property="og:image" content="https://virsaisu6.lv/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://virsaisu6.lv/">
+    <link rel="canonical" href="https://virsaisu6.lv/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preload" as="image" href="render2.jpg">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', Arial, sans-serif; }
+        body { background-color: #fcfcfc; color: #1a1a1a; line-height: 1.6; }
+
+        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; background-color: #ffffff; border-bottom: 1px solid #eaeaea; position: sticky; top: 0; z-index: 100; }
+        .logo { font-size: 22px; font-weight: bold; letter-spacing: 1px; }
+        .lang-switcher { display: flex; gap: 15px; font-size: 14px; font-weight: bold; }
+        .lang-btn { cursor: pointer; color: #888; transition: color 0.3s; user-select: none; }
+        .lang-btn:hover, .lang-btn.active { color: #1a1a1a; text-decoration: underline; text-underline-offset: 4px; }
+        .contact-info a { color: #1a1a1a; text-decoration: none; font-weight: 500; }
+
+        .hero { height: 60vh; background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('render2.jpg') center/cover no-repeat; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; color: #ffffff; }
+        .hero h1 { font-size: 44px; margin-bottom: 15px; font-weight: 400; max-width: 900px; }
+        .hero p { font-size: 18px; max-width: 650px; margin: 0 auto; color: #eeeeee; }
+
+        .about-project { padding: 80px 5% 40px 5%; max-width: 1000px; margin: 0 auto; }
+        .about-intro { font-size: 17px; color: #333; margin-bottom: 40px; line-height: 1.7; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 30px; }
+        .feature-item { padding: 25px; background-color: #ffffff; border: 1px solid #eaeaea; border-radius: 4px; }
+        .feature-item h3 { font-size: 16px; font-weight: 600; margin-bottom: 10px; color: #1a1a1a; }
+        .feature-item p { font-size: 15px; color: #555; line-height: 1.6; }
+
+        .gallery { padding: 40px 5%; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 15px; max-width: 1000px; margin: 0 auto; }
+        .gallery img { width: 100%; height: 170px; object-fit: cover; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); cursor: pointer; transition: transform 0.25s ease, box-shadow 0.25s ease; }
+        .gallery img:hover { transform: scale(1.03); box-shadow: 0 6px 16px rgba(0,0,0,0.15); }
+
+        .availability { padding: 60px 5%; max-width: 1000px; margin: 0 auto; }
+        .availability h2, .location h2 { font-size: 32px; margin-bottom: 40px; font-weight: 400; text-align: center; }
+        .table-row { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; border-bottom: 1px solid #ccc; }
+        .table-header { font-weight: bold; text-transform: uppercase; font-size: 12px; color: #888; border-bottom: 2px solid #1a1a1a; }
+        .col { flex: 1; text-align: left; }
+        .status-available { color: #27ae60; font-weight: bold; }
+        .status-reserved { color: #f39c12; font-weight: bold; }
+
+        .plan-btn { background-color: transparent; border: 1px solid #1a1a1a; color: #1a1a1a; padding: 8px 16px; font-size: 13px; cursor: pointer; border-radius: 3px; transition: all 0.2s; }
+        .plan-btn:hover { background-color: #1a1a1a; color: #ffffff; }
+
+        .modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.85); align-items: center; justify-content: center; padding: 20px; }
+        .modal-content { background-color: #ffffff; padding: 20px; border-radius: 6px; max-width: 1000px; max-height: 92vh; overflow-y: auto; position: relative; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .modal-title { font-size: 20px; font-weight: 500; margin-bottom: 15px; }
+        .modal-content img { max-width: 100%; max-height: 80vh; width: auto; height: auto; border-radius: 4px; display: block; margin: 0 auto; }
+        .close-modal { position: absolute; top: 10px; right: 16px; font-size: 30px; font-weight: bold; color: #555; cursor: pointer; line-height: 1; background: rgba(255, 255, 255, 0.8); border-radius: 50%; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; }
+        .close-modal:hover { color: #000; background: #fff; }
+
+        .location { padding: 20px 5% 80px 5%; max-width: 1000px; margin: 0 auto; }
+        .map-container { border-radius: 4px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        footer { padding: 60px 5%; background-color: #1a1a1a; color: #ffffff; text-align: center; }
+
+        @media (max-width: 700px) {
+            header { flex-direction: column; gap: 12px; }
+            .hero h1 { font-size: 28px; }
+            .features-grid { grid-template-columns: 1fr; }
+            .gallery { grid-template-columns: repeat(2, 1fr); }
+            .gallery img { height: 130px; }
+            .table-row { flex-direction: column; text-align: center; gap: 8px; }
+            .col { text-align: center; }
+            .table-header { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">VIRSAIŠU 6</div>
+        <div class="lang-switcher">
+            <div class="lang-btn active" role="button" tabindex="0" lang="ru" onclick="changeLanguage('ru', this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();changeLanguage('ru', this)}">RU</div>
+            <div class="lang-btn" role="button" tabindex="0" lang="lv" onclick="changeLanguage('lv', this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();changeLanguage('lv', this)}">LV</div>
+            <div class="lang-btn" role="button" tabindex="0" lang="en" onclick="changeLanguage('en', this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();changeLanguage('en', this)}">EN</div>
+        </div>
+        <div class="contact-info"><a href="tel:+37129102064">+371 29 102 064</a></div>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h1 data-key="hero_title">Virsaišu iela 6 — современный таунхаус на 4 секции в зелёном районе Риги</h1>
+            <p data-key="hero_subtitle">Четыре эксклюзивные секции с полной внутренней отделкой и приватными деревянными террасами.</p>
+        </div>
+    </section>
+
+    <section class="about-project">
+        <p class="about-intro" data-key="about_intro">Камерный двухэтажный проект на четыре просторные квартиры (в каждой 3 спальни, гостиная-кухня, 2 санузла и собственная терраса 12 м²) сочетает комфорт загородного дома с близостью к центру города. Выразительная архитектура построена на контрасте терракотово-красного (Tikkurila Q358) и графитово-серого (Tikkurila Q851) фасадов, дополненных авторским ботаническим рельефом на торцевой стене и фальцевой кровлей цвета антрацит (RAL 7016).</p>
+        <div class="features-grid">
+            <div class="feature-item">
+                <h3 data-key="feat1_title">Южная сторона и тихий двор</h3>
+                <p data-key="feat1_desc">Гостиные, деревянные террасы и зелёный внутренний двор всех четырёх секций ориентированы строго на юг. Корпус дома закрывает дворовую территорию от уличного движения, шума и пыли со стороны Virsaišu iela.</p>
+            </div>
+            <div class="feature-item">
+                <h3 data-key="feat2_title">Надёжный конструктив</h3>
+                <p data-key="feat2_desc">Несущие стены выполнены из керамзитобетонных блоков FIBO с утеплением 200 мм каменной ватой и силикон-акриловой штукатуркой.</p>
+            </div>
+            <div class="feature-item">
+                <h3 data-key="feat3_title">Энергоэффективность и свет</h3>
+                <p data-key="feat3_desc">В каждой секции предусмотрены тёплые полы, трёхкамерные стеклопакеты с солнцезащитой (в рамах RAL 7016) и французские балконы на втором этаже с ограждениями из нержавеющей стали.</p>
+            </div>
+            <div class="feature-item">
+                <h3 data-key="feat4_title">Удобство входной группы</h3>
+                <p data-key="feat4_desc">У входа на каждые две секции обустроен закрытый общий тамбур (3,96 м²) и отдельное техническое помещение (3,51 м²).</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <img src="V1.jpeg" alt="Фасад" loading="lazy" decoding="async" onclick="openPhoto(this)">
+        <img src="V6Vecher.jpeg" alt="Вечерний вид" loading="lazy" decoding="async" onclick="openPhoto(this)">
+        <img src="render1.jpg" alt="Вид с воздуха" loading="lazy" decoding="async" onclick="openPhoto(this)">
+        <img src="V6_gostinnaja.jpeg" alt="Гостиная" loading="lazy" decoding="async" onclick="openPhoto(this)">
+        <img src="V6_spalnja.jpeg" alt="Спальня" loading="lazy" decoding="async" onclick="openPhoto(this)">
+        <img src="V6_detskaja.jpeg" alt="Детская" loading="lazy" decoding="async" onclick="openPhoto(this)">
+        <img src="V3_vannaja.jpeg" alt="Ванная" loading="lazy" decoding="async" onclick="openPhoto(this)">
+        <img src="V3_dush.jpeg" alt="Душ" loading="lazy" decoding="async" onclick="openPhoto(this)">
+    </section>
+
+    <section class="availability">
+        <h2 data-key="table_title">Доступность секций</h2>
+        <div class="table-row table-header">
+            <div class="col" data-key="col_section">Секция</div>
+            <div class="col" data-key="col_area">Площадь</div>
+            <div class="col" data-key="col_price">Цена</div>
+            <div class="col" data-key="col_status">Статус</div>
+            <div class="col" data-key="col_plan">Планировка</div>
+        </div>
+        <div class="table-row">
+            <div class="col" data-key="sec_1">Секция 1</div>
+            <div class="col">110,43 м²</div>
+            <div class="col" data-key="price_req">По запросу</div>
+            <div class="col status-available" data-key="stat_avail">Свободно</div>
+            <div class="col"><button class="plan-btn" data-key="btn_plan" onclick="openPlan('1.jpg', 'sec_1')">Смотреть план</button></div>
+        </div>
+        <div class="table-row">
+            <div class="col" data-key="sec_2">Секция 2</div>
+            <div class="col">100,88 м²</div>
+            <div class="col" data-key="price_req">По запросу</div>
+            <div class="col status-reserved" data-key="stat_res">Резерв</div>
+            <div class="col"><button class="plan-btn" data-key="btn_plan" onclick="openPlan('2.jpg', 'sec_2')">Смотреть план</button></div>
+        </div>
+        <div class="table-row">
+            <div class="col" data-key="sec_3">Секция 3</div>
+            <div class="col">100,88 м²</div>
+            <div class="col" data-key="price_req">По запросу</div>
+            <div class="col status-available" data-key="stat_avail">Свободно</div>
+            <div class="col"><button class="plan-btn" data-key="btn_plan" onclick="openPlan('3.jpg', 'sec_3')">Смотреть план</button></div>
+        </div>
+        <div class="table-row">
+            <div class="col" data-key="sec_4">Секция 4</div>
+            <div class="col">101,8 м²</div>
+            <div class="col" data-key="price_req">По запросу</div>
+            <div class="col status-available" data-key="stat_avail">Свободно</div>
+            <div class="col"><button class="plan-btn" data-key="btn_plan" onclick="openPlan('4.jpg', 'sec_4')">Смотреть план</button></div>
+        </div>
+    </section>
+
+    <section class="location">
+        <h2 data-key="map_title">Расположение</h2>
+        <div class="map-container">
+            <iframe title="Virsaišu iela 6, Rīga" src="https://maps.google.com/maps?q=Virsai%C5%A1u%20iela%206,%20Riga&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <p data-key="footer_text">Для бронирования свяжитесь с нами: +371 29 102 064</p>
+    </footer>
+
+    <div id="planModal" class="modal" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-modal" onclick="closeModal()">×</span>
+            <div id="modalTitle" class="modal-title"></div>
+            <img id="modalImage" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Просмотр изображения">
+        </div>
+    </div>
+
+    <script>
+        let currentLang = 'ru';
+        const translations = {
+            "ru": {
+                "hero_title": "Virsaišu iela 6 — современный таунхаус на 4 секции в зелёном районе Риги",
+                "hero_subtitle": "Четыре эксклюзивные секции с полной внутренней отделкой и приватными деревянными террасами.",
+                "about_intro": "Камерный двухэтажный проект на четыре просторные квартиры (в каждой 3 спальни, гостиная-кухня, 2 санузла и собственная терраса 12 м²) сочетает комфорт загородного дома с близостью к центру города. Выразительная архитектура построена на контрасте терракотово-красного (Tikkurila Q358) и графитово-серого (Tikkurila Q851) фасадов, дополненных авторским ботаническим рельефом на торцевой стене и фальцевой кровлей цвета антрацит (RAL 7016).",
+                "feat1_title": "Южная сторона и тихий двор",
+                "feat1_desc": "Гостиные, деревянные террасы и зелёный внутренний двор всех четырёх секций ориентированы строго на юг. Корпус дома закрывает дворовую территорию от уличного движения, шума и пыли со стороны Virsaišu iela.",
+                "feat2_title": "Надёжный конструктив",
+                "feat2_desc": "Несущие стены выполнены из керамзитобетонных блоков FIBO с утеплением 200 мм каменной ватой и силикон-акриловой штукатуркой.",
+                "feat3_title": "Энергоэффективность и свет",
+                "feat3_desc": "В каждой секции предусмотрены тёплые полы, трёхкамерные стеклопакеты с солнцезащитой (в рамах RAL 7016) и французские балконы на втором этаже с ограждениями из нержавеющей стали.",
+                "feat4_title": "Удобство входной группы",
+                "feat4_desc": "У входа на каждые две секции обустроен закрытый общий тамбур (3,96 м²) и отдельное техническое помещение (3,51 м²).",
+                "table_title": "Доступность секций",
+                "col_section": "Секция", "col_area": "Площадь", "col_price": "Цена", "col_status": "Статус", "col_plan": "Планировка",
+                "sec_1": "Секция 1", "sec_2": "Секция 2", "sec_3": "Секция 3", "sec_4": "Секция 4",
+                "price_req": "По запросу", "stat_avail": "Свободно", "stat_res": "Резерв", "btn_plan": "Смотреть план",
+                "map_title": "Расположение", "footer_text": "Для бронирования свяжитесь с нами: +371 29 102 064"
+            },
+            "lv": {
+                "hero_title": "Virsaišu iela 6 — mūsdienīga četru dzīvokļu rindu māja zaļā Rīgas apkaimē",
+                "hero_subtitle": "Četras ekskluzīvas sekcijas ar pilnu iekšējo apdari un privātām koka terasēm.",
+                "about_intro": "Ekskluzīvs divstāvu rindu mājas projekts ar četrām pārdomātām sekcijām (katrā 3 guļamistabas, plaša viesistaba, 2 sanmezgli un privāta 12 m² terase) apvieno privātmājas mieru ar pilsētas centra tuvumu. Ēkas arhitektūrā izmantots izteiksmīgs divu toņu fasādes risinājums — silti terakotas sarkanais (Tikkurila Q358) un atturīgi pelēkais (Tikkurila Q851), ko papildina dekoratīvs botāniskā ornamenta reljefs uz gala fasādes un tumši pelēks skārda valcprofila jumts (RAL 7016).",
+                "feat1_title": "Saulaina dienvidu orientācija un privātums",
+                "feat1_desc": "Visu četru dzīvokļu viesistabas, privātās koka dēļu terases un zaļais iekšpagalms ir vērsti uz dienvidiem. Ēkas novietojums gar Virsaišu ielu pilnībā norobežo pagalma zonu no ielas trokšņiem un putekļiem.",
+                "feat2_title": "Kvalitatīva būvniecība",
+                "feat2_desc": "Ārsienas mūrētas no keramzītbetona blokiem (FIBO) ar 200 mm akmens vates siltumizolāciju un elpojošu silikona-akrila apmetumu.",
+                "feat3_title": "Energoefektivitāte un komforts",
+                "feat3_desc": "Visos dzīvokļos izbūvētas siltās grīdas, uzstādītas trīsslāņu stikla paketes ar saules aizsardzību (RAL 7016 rāmjos) un franču balkoni otrā stāva logiem ar nerūsējošā tērauda margām.",
+                "feat4_title": "Pārdomāta koplietošanas zona",
+                "feat4_desc": "Pie ieejas katrām divām sekcijām ir slēgta āra priekštelpa (3,96 m²) un koplietošanas tehniskā telpa (3,51 m²) inženierkomunikācijām un mantu glabāšanai.",
+                "table_title": "Sekciju pieejamība",
+                "col_section": "Sekcija", "col_area": "Platība", "col_price": "Cena", "col_status": "Statuss", "col_plan": "Plānojums",
+                "sec_1": "Sekcija 1", "sec_2": "Sekcija 2", "sec_3": "Sekcija 3", "sec_4": "Sekcija 4",
+                "price_req": "Pēc pieprasījuma", "stat_avail": "Brīvs", "stat_res": "Rezervēts", "btn_plan": "Skatīt plānu",
+                "map_title": "Atrašanās vieta", "footer_text": "Rezervācijai sazinieties ar mums: +371 29 102 064"
+            },
+            "en": {
+                "hero_title": "Virsaišu iela 6 — modern 4-unit townhouse in a green area of Riga",
+                "hero_subtitle": "Four exclusive sections with full interior finish and private wooden terraces.",
+                "about_intro": "An intimate two-story project featuring four spacious residences (each with 3 bedrooms, an open-plan living room and kitchen, 2 bathrooms, and a private 12 m² terrace) combines suburban tranquility with proximity to the city center. Its expressive architecture relies on a contrast of terracotta red (Tikkurila Q358) and graphite gray (Tikkurila Q851) facades, complemented by a bespoke botanical relief on the end wall and an anthracite standing-seam roof (RAL 7016).",
+                "feat1_title": "Sunny south orientation and privacy",
+                "feat1_desc": "The living rooms, private wooden terraces, and green courtyard of all four units face strictly south. Positioned along Virsaišu Street, the building completely shields the courtyard from street traffic, noise, and dust.",
+                "feat2_title": "Quality construction",
+                "feat2_desc": "Exterior load-bearing walls are built from FIBO expanded clay aggregate blocks with 200 mm mineral wool insulation and breathable silicone-acrylic plaster.",
+                "feat3_title": "Energy efficiency and comfort",
+                "feat3_desc": "Every unit is equipped with underfloor heating, triple-glazed solar-control windows (in RAL 7016 frames), and second-floor French balconies with stainless steel railings.",
+                "feat4_title": "Thoughtful shared entrance area",
+                "feat4_desc": "Each pair of units shares an enclosed exterior vestibule (3.96 m²) and a dedicated utility/storage room (3.51 m²).",
+                "table_title": "Section Availability",
+                "col_section": "Section", "col_area": "Area", "col_price": "Price", "col_status": "Status", "col_plan": "Floor Plan",
+                "sec_1": "Section 1", "sec_2": "Section 2", "sec_3": "Section 3", "sec_4": "Section 4",
+                "price_req": "On request", "stat_avail": "Available", "stat_res": "Reserved", "btn_plan": "View plan",
+                "map_title": "Location", "footer_text": "For booking contact us: +371 29 102 064"
+            }
+        };
+
+        function changeLanguage(lang, btnElement) {
+            currentLang = lang;
+            document.documentElement.lang = lang;
+            document.querySelectorAll('[data-key]').forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (translations[lang][key]) el.textContent = translations[lang][key];
+            });
+            document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+            if (btnElement) btnElement.classList.add('active');
+        }
+
+        function openPlan(imageSrc, sectionKey) {
+            document.getElementById('modalImage').src = imageSrc;
+            const title = document.getElementById('modalTitle');
+            title.textContent = translations[currentLang][sectionKey];
+            title.style.display = 'block';
+            document.getElementById('planModal').style.display = 'flex';
+        }
+
+        function openPhoto(imgElement) {
+            document.getElementById('modalImage').src = imgElement.src;
+            document.getElementById('modalTitle').style.display = 'none';
+            document.getElementById('planModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('planModal').style.display = 'none';
+        }
+
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+    </script>
+</body>
+</html>
