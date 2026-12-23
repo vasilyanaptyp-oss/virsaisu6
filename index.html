@@ -16,8 +16,8 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="icon" href="favicon.ico" sizes="32x32">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="preload" as="image" href="img/render2.webp" type="image/webp" media="(min-width: 701px)">
-    <link rel="preload" as="image" href="img/render2-m.webp" type="image/webp" media="(max-width: 700px)">
+    <link rel="preload" as="image" href="img/fasade-iela.webp" type="image/webp" media="(min-width: 701px)">
+    <link rel="preload" as="image" href="img/fasade-iela-m.webp" type="image/webp" media="(max-width: 700px)">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', Arial, sans-serif; }
         body { background-color: #fcfcfc; color: #1a1a1a; line-height: 1.6; }
@@ -32,7 +32,7 @@
         .header-cta-btn { background-color: #1a1a1a; color: #ffffff; border: 1px solid #1a1a1a; padding: 9px 18px; font-size: 13px; font-weight: 500; cursor: pointer; border-radius: 3px; transition: all 0.2s; }
         .header-cta-btn:hover { background-color: #333333; }
 
-        .hero { height: 60vh; background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('img/render2.webp') center/cover no-repeat; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; color: #ffffff; }
+        .hero { height: 60vh; background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('img/fasade-iela.webp') center/cover no-repeat; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; color: #ffffff; }
         .hero h1 { font-size: 44px; margin-bottom: 15px; font-weight: 400; max-width: 900px; }
         .hero p { font-size: 18px; max-width: 650px; margin: 0 auto 28px auto; color: #eeeeee; }
         .hero-cta-btn { background-color: #ffffff; color: #1a1a1a; border: none; padding: 13px 28px; font-size: 14px; font-weight: 600; cursor: pointer; border-radius: 3px; transition: all 0.25s; letter-spacing: 0.3px; }
@@ -256,7 +256,7 @@
             .distance-time { font-size: 22px; }
             .infra-card { padding: 20px 18px; }
         }
-        @media (max-width: 700px) { .hero { background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('img/render2-m.webp'); } }
+        @media (max-width: 700px) { .hero { background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('img/fasade-iela-m.webp'); } }
     </style>
 </head>
 <body>
@@ -379,22 +379,22 @@
     <section class="gallery-section">
         <h2 data-key="gallery_title">Arhitektūra un interjeri</h2>
         <div class="gallery-filters">
-            <button class="gallery-filter-btn active" onclick="filterGallery('all', this)" data-key="gal_filter_all">Visi foto (13)</button>
+            <button class="gallery-filter-btn active" onclick="filterGallery('all', this)" data-key="gal_filter_all">Visi foto (17)</button>
             <button class="gallery-filter-btn" onclick="filterGallery('exterior', this)" data-key="gal_filter_ext">Eksterjers un pagalms (4)</button>
-            <button class="gallery-filter-btn" onclick="filterGallery('interior', this)" data-key="gal_filter_int">Japandi interjeri (9)</button>
+            <button class="gallery-filter-btn" onclick="filterGallery('interior', this)" data-key="gal_filter_int">Japandi interjeri (13)</button>
         </div>
 
         <div class="gallery" id="galleryGrid">
             <div class="gallery-item" data-category="exterior" onclick="openGalleryByIndex(0)">
-                <img src="img/t/V1.webp" loading="lazy" decoding="async" alt="Fasādes arhitektūra no pagalma puses">
+                <img src="img/t/V1.webp" loading="lazy" decoding="async" alt="Fasāde no Virsaišu ielas puses">
                 <div class="gallery-item-overlay">
-                    <span class="gallery-item-caption" data-key="gal_cap_0">Fasādes arhitektūra un dienvidu terases</span>
+                    <span class="gallery-item-caption" data-key="gal_cap_0">Fasāde no Virsaišu ielas puses</span>
                 </div>
             </div>
             <div class="gallery-item" data-category="exterior" onclick="openGalleryByIndex(1)">
-                <img src="img/t/V6Vecher.webp" loading="lazy" decoding="async" alt="Vakara arhitektūras apgaismojums">
+                <img src="img/t/fasade-pagalms.webp" loading="lazy" decoding="async" alt="Fasāde no pagalma puses ar terasēm un dārzu">
                 <div class="gallery-item-overlay">
-                    <span class="gallery-item-caption" data-key="gal_cap_1">Vakara arhitektoniskais apgaismojums</span>
+                    <span class="gallery-item-caption" data-key="gal_cap_1">Fasāde no pagalma: terases un dārzs</span>
                 </div>
             </div>
             <div class="gallery-item" data-category="exterior" onclick="openGalleryByIndex(2)">
@@ -403,61 +403,85 @@
                     <span class="gallery-item-caption" data-key="gal_cap_2">Skats no augšas: iekšpagalms un autostāvvieta</span>
                 </div>
             </div>
-            <div class="gallery-item" data-category="exterior" onclick="openGalleryByIndex(12)">
+            <div class="gallery-item" data-category="exterior" onclick="openGalleryByIndex(3)">
                 <img src="img/t/plan.webp" loading="lazy" decoding="async" alt="Zemesgabala, pagalma un terašu plāns">
                 <div class="gallery-item-overlay">
                     <span class="gallery-item-caption" data-key="gal_cap_12">Zemesgabala, terašu un stāvvietas plāns</span>
                 </div>
             </div>
-            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(3)">
+            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(4)">
                 <img src="img/t/V6_gostinnaja.webp" loading="lazy" decoding="async" alt="Dzīvojamā istaba ar izeju uz dienvidu terasi">
                 <div class="gallery-item-overlay">
                     <span class="gallery-item-caption" data-key="gal_cap_3">Viesistaba ar virtuvi un izeju uz terasi</span>
                 </div>
             </div>
-            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(4)">
+            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(5)">
                 <img src="img/t/V6_spalnja.webp" loading="lazy" decoding="async" alt="Galvenā guļamistaba Japandi stilā">
                 <div class="gallery-item-overlay">
                     <span class="gallery-item-caption" data-key="gal_cap_4">Galvenā guļamistaba Japandi estētikā</span>
                 </div>
             </div>
-            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(5)">
+            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(6)">
+                <img src="img/t/gulamistaba-2.webp" loading="lazy" decoding="async" alt="Guļamistaba siltos toņos">
+                <div class="gallery-item-overlay">
+                    <span class="gallery-item-caption" data-key="gal_cap_13">Guļamistaba siltos toņos</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(7)">
+                <img src="img/t/gulamistaba-3.webp" loading="lazy" decoding="async" alt="Guļamistaba pie augsta loga">
+                <div class="gallery-item-overlay">
+                    <span class="gallery-item-caption" data-key="gal_cap_14">Guļamistaba pie augsta loga</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(8)">
+                <img src="img/t/gulamistaba-4.webp" loading="lazy" decoding="async" alt="Guļamistaba: gulta un naktsskapīši">
+                <div class="gallery-item-overlay">
+                    <span class="gallery-item-caption" data-key="gal_cap_15">Guļamistaba: gulta un naktsskapīši</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(9)">
+                <img src="img/t/gulamistaba-5.webp" loading="lazy" decoding="async" alt="Guļamistaba: skapis un tualetes galdiņš">
+                <div class="gallery-item-overlay">
+                    <span class="gallery-item-caption" data-key="gal_cap_16">Guļamistaba: skapis un tualetes galdiņš</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(10)">
                 <img src="img/t/V6_detskaja.webp" loading="lazy" decoding="async" alt="Bērnu istaba vai kabinets">
                 <div class="gallery-item-overlay">
                     <span class="gallery-item-caption" data-key="gal_cap_5">Bērnistaba / kabinets 2. stāvā</span>
                 </div>
             </div>
-            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(6)">
+            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(11)">
                 <img src="img/t/V3_vannaja.webp" loading="lazy" decoding="async" alt="Vannas istaba ar travertīna apdari">
                 <div class="gallery-item-overlay">
                     <span class="gallery-item-caption" data-key="gal_cap_6">2. stāva sanmezgls ar travertīna apdari</span>
                 </div>
             </div>
-            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(7)">
+            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(12)">
                 <img src="img/t/V3_dush.webp" loading="lazy" decoding="async" alt="Duša grīdas līmenī">
                 <div class="gallery-item-overlay">
                     <span class="gallery-item-caption" data-key="gal_cap_7">Dušas zona vienā līmenī ar grīdu</span>
                 </div>
             </div>
-            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(8)">
+            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(13)">
                 <img src="img/t/V6_gostinaja2.webp" loading="lazy" decoding="async" alt="Dzīvojamā un ēdamzona ar koka līstēm">
                 <div class="gallery-item-overlay">
                     <span class="gallery-item-caption" data-key="gal_cap_8">Viesistaba un ēdamzona ar koka līstēm</span>
                 </div>
             </div>
-            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(9)">
+            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(14)">
                 <img src="img/t/V6sotinaja1.webp" loading="lazy" decoding="async" alt="Virtuve un dzīvojamā istaba pie panorāmas logiem">
                 <div class="gallery-item-overlay">
                     <span class="gallery-item-caption" data-key="gal_cap_9">Virtuve-viesistaba pie augstiem logiem</span>
                 </div>
             </div>
-            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(10)">
+            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(15)">
                 <img src="img/t/V6_lestnica.webp" loading="lazy" decoding="async" alt="Ozolkoka kāpnes un iebūvēta glabātava zem kāpnēm">
                 <div class="gallery-item-overlay">
                     <span class="gallery-item-caption" data-key="gal_cap_10">Kāpnes ar redeļu skapi un veļas zonu</span>
                 </div>
             </div>
-            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(11)">
+            <div class="gallery-item" data-category="interior" onclick="openGalleryByIndex(16)">
                 <img src="img/t/V6_dush.webp" loading="lazy" decoding="async" alt="Sanmezgls ar terrazzo, tumšu akmeni un ovālu spoguli">
                 <div class="gallery-item-overlay">
                     <span class="gallery-item-caption" data-key="gal_cap_11">Sanmezgls ar teraco un dušas zonu</span>
@@ -492,7 +516,7 @@
             </div>
 
             <div class="facade-stage">
-                <img src="img/render2.webp" srcset="img/render2-m.webp 1400w, img/render2.webp 2000w" sizes="(max-width: 1000px) 90vw, 900px" width="2000" height="1500" loading="lazy" decoding="async" alt="Rindu mājas Virsaišu iela 6 fasāde: sekcijas 4, 3 (pelēkā fasāde) un 2, 1 (sarkanā fasāde)">
+                <img src="img/fasade-iela.webp" srcset="img/fasade-iela-m.webp 1000w, img/fasade-iela.webp 1448w" sizes="(max-width: 1000px) 90vw, 900px" width="1448" height="1086" loading="lazy" decoding="async" alt="Rindu mājas Virsaišu iela 6 fasāde: sekcijas 4, 3 (pelēkā fasāde) un 2, 1 (sarkanā fasāde)">
                 <svg class="facade-svg-overlay" viewBox="0 0 1000 750" preserveAspectRatio="none" aria-label="Interaktīva sekciju shēma">
                     <!-- Секция 4 (левая крайняя серая часть с ботаническим орнаментом) -->
                     <polygon id="zone-sec_4" class="sec-zone active" points="198,224 281,95 398,134 398,148 542,195 562,165 562,474 398,513 198,495"
@@ -546,7 +570,7 @@
                         <span class="drawer-status-badge avail" id="drawerSecStatus">Brīvs</span>
                     </div>
                     <div class="drawer-specs-row">
-                        <span><strong data-key="drawer_lbl_area">Kopējā platība:</strong> <span id="drawerSecArea">110,43 m²</span></span>
+                        <span><strong data-key="drawer_lbl_area">Kopējā platība:</strong> <span id="drawerSecArea">101,8 m²</span></span>
                         <span><strong data-key="drawer_lbl_rooms">Plānojums:</strong> <span id="drawerSecRooms">3 guļamistabas + viesistaba ar virtuvi, 2 sanmezgli</span></span>
                         <span><strong data-key="drawer_lbl_terrace">Terase un stāvvieta:</strong> <span id="drawerSecTerrace">12 m² (dienvidi) + 1 autostāvvieta</span></span>
                     </div>
@@ -578,7 +602,7 @@
         </div>
         <div class="table-row" id="row-sec_1" onclick="selectSection('sec_1')">
             <div class="col" data-key="sec_1">Sekcija 1</div>
-            <div class="col">101,8 m²</div>
+            <div class="col">110,43 m²</div>
             <div class="col" data-key="price_req">Pēc pieprasījuma</div>
             <div class="col status-available" data-key="stat_avail">Brīvs</div>
             <div class="col col-actions" onclick="event.stopPropagation()">
@@ -608,7 +632,7 @@
         </div>
         <div class="table-row highlighted-row" id="row-sec_4" onclick="selectSection('sec_4')">
             <div class="col" data-key="sec_4">Sekcija 4</div>
-            <div class="col">110,43 m²</div>
+            <div class="col">101,8 m²</div>
             <div class="col" data-key="price_req">Pēc pieprasījuma</div>
             <div class="col status-available" data-key="stat_avail">Brīvs</div>
             <div class="col col-actions" onclick="event.stopPropagation()">
@@ -778,10 +802,10 @@
                     <label for="inqSection" data-key="form_label_section">Interesējošā sekcija</label>
                     <select id="inqSection" name="section">
                         <option value="all" data-key="opt_all">Visas pieejamās sekcijas</option>
-                        <option value="sec_1" data-key="opt_sec_1">Sekcija 1 (101,8 m² · Brīvs)</option>
+                        <option value="sec_1" data-key="opt_sec_1">Sekcija 1 (110,43 m² · Brīvs)</option>
                         <option value="sec_2" data-key="opt_sec_2">Sekcija 2 (100,88 m² · Brīvs)</option>
                         <option value="sec_3" data-key="opt_sec_3">Sekcija 3 (100,88 m² · Brīvs)</option>
-                        <option value="sec_4" data-key="opt_sec_4">Sekcija 4 (110,43 m² · Brīvs)</option>
+                        <option value="sec_4" data-key="opt_sec_4">Sekcija 4 (101,8 m² · Brīvs)</option>
                     </select>
                 </div>
 
@@ -829,7 +853,7 @@
         const sectionsData = {
             sec_1: {
                 key: 'sec_1',
-                area: '101,8 m²',
+                area: '110,43 m²',
                 status: 'avail',
                 planImg: 'img/plan-1.webp',
                 roomsKey: 'drawer_rooms_val',
@@ -853,7 +877,7 @@
             },
             sec_4: {
                 key: 'sec_4',
-                area: '110,43 m²',
+                area: '101,8 m²',
                 status: 'avail',
                 planImg: 'img/plan-4.webp',
                 roomsKey: 'drawer_rooms_val',
@@ -863,18 +887,22 @@
 
         const galleryItemsData = [
             { src: 'img/V1.webp', category: 'exterior', captionKey: 'gal_cap_0' },
-            { src: 'img/V6Vecher.webp', category: 'exterior', captionKey: 'gal_cap_1' },
+            { src: 'img/fasade-pagalms.webp', category: 'exterior', captionKey: 'gal_cap_1' },
             { src: 'img/render1.webp', category: 'exterior', captionKey: 'gal_cap_2' },
+            { src: 'img/plan.webp', category: 'exterior', captionKey: 'gal_cap_12' },
             { src: 'img/V6_gostinnaja.webp', category: 'interior', captionKey: 'gal_cap_3' },
             { src: 'img/V6_spalnja.webp', category: 'interior', captionKey: 'gal_cap_4' },
+            { src: 'img/gulamistaba-2.webp', category: 'interior', captionKey: 'gal_cap_13' },
+            { src: 'img/gulamistaba-3.webp', category: 'interior', captionKey: 'gal_cap_14' },
+            { src: 'img/gulamistaba-4.webp', category: 'interior', captionKey: 'gal_cap_15' },
+            { src: 'img/gulamistaba-5.webp', category: 'interior', captionKey: 'gal_cap_16' },
             { src: 'img/V6_detskaja.webp', category: 'interior', captionKey: 'gal_cap_5' },
             { src: 'img/V3_vannaja.webp', category: 'interior', captionKey: 'gal_cap_6' },
             { src: 'img/V3_dush.webp', category: 'interior', captionKey: 'gal_cap_7' },
             { src: 'img/V6_gostinaja2.webp', category: 'interior', captionKey: 'gal_cap_8' },
             { src: 'img/V6sotinaja1.webp', category: 'interior', captionKey: 'gal_cap_9' },
             { src: 'img/V6_lestnica.webp', category: 'interior', captionKey: 'gal_cap_10' },
-            { src: 'img/V6_dush.webp', category: 'interior', captionKey: 'gal_cap_11' },
-            { src: 'img/plan.webp', category: 'exterior', captionKey: 'gal_cap_12' }
+            { src: 'img/V6_dush.webp', category: 'interior', captionKey: 'gal_cap_11' }
         ];
 
         let activeGalleryFilter = 'all';
@@ -929,11 +957,11 @@
                 "gallery_title": "Архитектура и интерьеры",
                 "site_plan_title": "План участка, двора и террас · Virsaišu iela 6",
                 "site_plan_caption": "План участка и террас: заезд и парковка, зелёный газон, приватные террасы 12 м² и привязка секций",
-                "gal_filter_all": "Все фото (13)",
+                "gal_filter_all": "Все фото (17)",
                 "gal_filter_ext": "Экстерьер и двор (4)",
-                "gal_filter_int": "Интерьеры Japandi (9)",
-                "gal_cap_0": "Архитектура фасада и южные террасы",
-                "gal_cap_1": "Вечерняя архитектурная подсветка",
+                "gal_filter_int": "Интерьеры Japandi (13)",
+                "gal_cap_0": "Фасад со стороны улицы Virsaišu",
+                "gal_cap_1": "Фасад со двора: террасы и сад",
                 "gal_cap_2": "Вид с высоты: внутренний двор и парковка",
                 "gal_cap_3": "Гостиная-кухня с выходом на террасу",
                 "gal_cap_4": "Главная спальня в эстетике Japandi",
@@ -945,6 +973,10 @@
                 "gal_cap_10": "Лестница с реечным хранением и постирочной зоной",
                 "gal_cap_11": "Санузел с терраццо и душевой зоной",
                 "gal_cap_12": "План участка, террас и парковки",
+                "gal_cap_13": "Спальня в тёплых тонах",
+                "gal_cap_14": "Спальня у высокого окна",
+                "gal_cap_15": "Спальня: кровать и прикроватные тумбы",
+                "gal_cap_16": "Спальня: шкаф и туалетный столик",
                 "general_plan_heading": "Общий план участка и поэтажная схема секций",
                 "general_plan_desc": "Единый план благоустройства, террас, парковки и расположения секций 1–4",
                 "btn_general_plan": "Общий план",
@@ -958,7 +990,7 @@
                 "btn_plan_full": "Смотреть план",
                 "col_section": "Секция", "col_area": "Площадь", "col_price": "Цена", "col_status": "Статус", "col_actions": "Действия",
                 "sec_1": "Секция 1", "sec_2": "Секция 2", "sec_3": "Секция 3", "sec_4": "Секция 4",
-                "price_req": "По запросу", "stat_avail": "Свободно", "stat_res": "Резерв",
+                "price_req": "По запросу", "stat_avail": "Свободно", "stat_res": "Зарезервировано",
                 "btn_plan": "План", "btn_inquire": "Запросить цену",
                 "map_title": "Инфраструктура и расстояния в Риге",
                 "loc_lead": "Улица Вирсайшу расположена в исторической части Латгальского предместья, в окружении уютных зелёных скверов, парков и характерной для Риги архитектуры XIX и начала XX века.<br><br>Район сохраняет особую атмосферу старой Риги: самобытная историческая застройка, культурные достопримечательности, близость к набережной Даугавы и центру города создают уникальное сочетание городского ритма и спокойствия.<br><br>Сегодня эта часть Риги открывает новые перспективы развития: обновление городской среды, современные жилые проекты и благоустройство общественных пространств постепенно формируют комфортный и привлекательный район, сохраняя его исторический характер. Это возможность жить в настоящей Риге, где архитектурное наследие встречается с современным комфортом.",
@@ -1010,10 +1042,10 @@
                 "form_subtitle": "Оставьте контакты. Мы отправим детальную презентацию на e-mail и согласуем удобное время просмотра объекта.",
                 "form_label_section": "Интересующая секция",
                 "opt_all": "Все доступные секции",
-                "opt_sec_1": "Секция 1 (101,8 м² · Свободно)",
+                "opt_sec_1": "Секция 1 (110,43 м² · Свободно)",
                 "opt_sec_2": "Секция 2 (100,88 м² · Свободно)",
                 "opt_sec_3": "Секция 3 (100,88 м² · Свободно)",
-                "opt_sec_4": "Секция 4 (110,43 м² · Свободно)",
+                "opt_sec_4": "Секция 4 (101,8 м² · Свободно)",
                 "form_label_name": "Ваше имя *",
                 "form_label_phone": "Телефон *",
                 "form_label_email": "E-mail (необязательно)",
@@ -1073,11 +1105,11 @@
                 "gallery_title": "Arhitektūra un interjeri",
                 "site_plan_title": "Zemesgabala, pagalma un terašu plāns · Virsaišu iela 6",
                 "site_plan_caption": "Zemesgabala un terašu plāns: iebrauktuve un stāvvieta, zaļais zāliens, 12 m² privātās terases un sekciju piesaiste",
-                "gal_filter_all": "Visi foto (13)",
+                "gal_filter_all": "Visi foto (17)",
                 "gal_filter_ext": "Eksterjers un pagalms (4)",
-                "gal_filter_int": "Japandi interjeri (9)",
-                "gal_cap_0": "Fasādes arhitektūra un dienvidu terases",
-                "gal_cap_1": "Vakara arhitektoniskais apgaismojums",
+                "gal_filter_int": "Japandi interjeri (13)",
+                "gal_cap_0": "Fasāde no Virsaišu ielas puses",
+                "gal_cap_1": "Fasāde no pagalma: terases un dārzs",
                 "gal_cap_2": "Skats no augšas: iekšpagalms un autostāvvieta",
                 "gal_cap_3": "Viesistaba ar virtuvi un izeju uz terasi",
                 "gal_cap_4": "Galvenā guļamistaba Japandi estētikā",
@@ -1089,6 +1121,10 @@
                 "gal_cap_10": "Kāpnes ar redeļu skapi un veļas zonu",
                 "gal_cap_11": "Sanmezgls ar teraco un dušas zonu",
                 "gal_cap_12": "Zemesgabala, terašu un stāvvietas plāns",
+                "gal_cap_13": "Guļamistaba siltos toņos",
+                "gal_cap_14": "Guļamistaba pie augsta loga",
+                "gal_cap_15": "Guļamistaba: gulta un naktsskapīši",
+                "gal_cap_16": "Guļamistaba: skapis un tualetes galdiņš",
                 "general_plan_heading": "Kopējais zemesgabala plāns un sekciju shēma",
                 "general_plan_desc": "Vienots labiekārtojuma, terašu, stāvvietas un 1.–4. sekcijas izvietojuma plāns",
                 "btn_general_plan": "Kopējais plāns",
@@ -1154,10 +1190,10 @@
                 "form_subtitle": "Atstājiet kontaktinformāciju. Nosūtīsim detalizētu prezentāciju uz e-pastu un saskaņosim ērtāko apskates laiku.",
                 "form_label_section": "Interesējošā sekcija",
                 "opt_all": "Visas pieejamās sekcijas",
-                "opt_sec_1": "Sekcija 1 (101,8 m² · Brīvs)",
+                "opt_sec_1": "Sekcija 1 (110,43 m² · Brīvs)",
                 "opt_sec_2": "Sekcija 2 (100,88 m² · Brīvs)",
                 "opt_sec_3": "Sekcija 3 (100,88 m² · Brīvs)",
-                "opt_sec_4": "Sekcija 4 (110,43 m² · Brīvs)",
+                "opt_sec_4": "Sekcija 4 (101,8 m² · Brīvs)",
                 "form_label_name": "Jūsu vārds *",
                 "form_label_phone": "Tālrunis *",
                 "form_label_email": "E-pasts (nav obligāts)",
@@ -1217,11 +1253,11 @@
                 "gallery_title": "Architecture & Interiors",
                 "site_plan_title": "Site, Courtyard & Terrace Plan · Virsaišu iela 6",
                 "site_plan_caption": "Site & terrace plan: driveway and parking, green lawn, 12 m² private terraces, and section layout",
-                "gal_filter_all": "All Photos (13)",
+                "gal_filter_all": "All Photos (17)",
                 "gal_filter_ext": "Exterior & Courtyard (4)",
-                "gal_filter_int": "Japandi Interiors (9)",
-                "gal_cap_0": "Facade architecture and south-facing terraces",
-                "gal_cap_1": "Evening architectural lighting",
+                "gal_filter_int": "Japandi Interiors (13)",
+                "gal_cap_0": "Facade from Virsaišu street",
+                "gal_cap_1": "Courtyard facade: terraces and garden",
                 "gal_cap_2": "Aerial view: private courtyard and parking",
                 "gal_cap_3": "Living room & kitchen opening onto the terrace",
                 "gal_cap_4": "Master bedroom in Japandi aesthetics",
@@ -1233,6 +1269,10 @@
                 "gal_cap_10": "Staircase with slatted storage & laundry zone",
                 "gal_cap_11": "Bathroom with terrazzo & shower area",
                 "gal_cap_12": "Site, terrace & parking plan",
+                "gal_cap_13": "Bedroom in warm tones",
+                "gal_cap_14": "Bedroom by a tall window",
+                "gal_cap_15": "Bedroom: bed and bedside tables",
+                "gal_cap_16": "Bedroom: wardrobe and dressing table",
                 "general_plan_heading": "General Site Plan & Section Overview",
                 "general_plan_desc": "Unified plan of landscaping, terraces, parking, and layout of sections 1–4",
                 "btn_general_plan": "General Plan",
@@ -1298,10 +1338,10 @@
                 "form_subtitle": "Leave your contact details. We will send the full presentation to your email and arrange a convenient viewing time.",
                 "form_label_section": "Preferred Section",
                 "opt_all": "All available sections",
-                "opt_sec_1": "Section 1 (101.8 m² · Available)",
+                "opt_sec_1": "Section 1 (110.43 m² · Available)",
                 "opt_sec_2": "Section 2 (100.88 m² · Available)",
                 "opt_sec_3": "Section 3 (100.88 m² · Available)",
-                "opt_sec_4": "Section 4 (110.43 m² · Available)",
+                "opt_sec_4": "Section 4 (101.8 m² · Available)",
                 "form_label_name": "Your Name *",
                 "form_label_phone": "Phone Number *",
                 "form_label_email": "E-mail (optional)",
